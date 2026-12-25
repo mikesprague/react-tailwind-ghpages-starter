@@ -64,7 +64,7 @@
     "cssnano": "10.2.0",
     "cz-git": "1.14.1",
     "globals": "17.15.1",
-    "oxfmt": "0.83.0",
+    "oxfmt": "0.84.0",
     "oxlint": "1.99.0",
     "tailwindcss": "4.3.5",
     "typescript": "npm:@typescript/typescript6@6.0.2",
